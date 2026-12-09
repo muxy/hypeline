@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Get started with Muxy Hypeline: connect a game to Twitch, explore the Unity and Godot SDKs, and set up your channel.">
+  <meta name="description" content="Get started with Muxy Hypeline: connect a game to Twitch, explore the Unity SDK, and set up your channel. Godot support is coming soon.">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0d0d0d">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +17,7 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="topbar">
   <a class="brand" href="#overview"><img src="assets/muxy-logo.png" alt="Muxy" width="117" height="36"><span class="divider" aria-hidden="true">/</span><span>Hypeline <small>Docs</small></span></a>
-  <a class="top-link" href="https://dashboard.twitch.tv/extensions/i575hs2x9lb3u8hqujtezit03w1740">Get the Twitch extension <span aria-hidden="true">↗</span></a>
+  <span class="top-link pending-text">Twitch extension · Awaiting approval</span>
 </header>
 <div class="layout">
   <aside class="sidebar" aria-label="Documentation navigation">
@@ -27,17 +27,17 @@
       <a href="#overview">Overview</a><a href="#how-it-works">How it works</a><a href="#choose-engine">Choose your engine</a><a href="#developers">For game developers</a><a href="#creators">For creators</a><a href="#troubleshooting">Troubleshooting</a>
       <p class="nav-group">ENGINE GUIDES</p>
       <a href="https://muxy.github.io/hypeline-unity/">Unity tutorial <span aria-hidden="true">↗</span></a>
-      <a href="https://muxy.github.io/hypeline-godot/">Godot tutorial <span aria-hidden="true">↗</span></a>
+      <span class="nav-pending">Godot <small>Coming soon</small></span>
     </nav>
-    <div class="sidebar-footer"><span class="dot"></span> Audience interaction, in your game.<br><a href="https://www.muxy.io/gateway">Explore Muxy Gateway ↗</a></div>
+    <div class="sidebar-footer"><span class="dot"></span> Audience interaction, in your game.<br><a href="https://www.muxy.io/">Explore Muxy ↗</a></div>
   </aside>
   <main id="main">
     <div class="breadcrumb">Hypeline <span>/</span> Getting started</div>
     <section class="hero" id="overview" aria-labelledby="page-title">
       <div class="eyebrow"><span></span> AUDIENCE INTERACTION, IN YOUR GAME</div>
       <h1 id="page-title">Bring your viewers into the game.</h1>
-      <p class="lead">Muxy Hypeline connects your game to the Muxy Gateway Twitch extension, giving viewers ways to take part in the action while a creator streams.</p>
-      <div class="hero-meta"><span>Unity + Godot</span><span>Twitch interactivity</span><span>Made for game developers</span></div>
+      <p class="lead">Muxy Hypeline connects your game to the Muxy Hypeline Twitch extension, giving viewers ways to take part in the action while a creator streams. The extension is currently awaiting Twitch approval.</p>
+      <div class="hero-meta"><span>Unity · Godot coming soon</span><span>Twitch interactivity</span><span>Made for game developers</span></div>
       <div class="hero-actions"><a class="button primary" href="#choose-engine">Start building <span aria-hidden="true">→</span></a><a class="text-link" href="#creators">Connecting as a creator? <span aria-hidden="true">↗</span></a></div>
       <div class="outcome"><span class="outcome-icon" aria-hidden="true">✦</span><div><strong>Make the audience part of the experience</strong><p>Let viewers trigger game actions, vote in polls, and see game information when your game supports those features.</p></div></div>
     </section>
@@ -45,41 +45,42 @@
       <div class="section-label">THE BIG PICTURE</div><h2>How Hypeline works</h2>
       <p>A developer adds Hypeline to a game and chooses which interactions to support. A creator connects that game to their Twitch channel. Viewers then interact through the extension on the creator’s channel.</p>
       <div class="connection-map" aria-label="A viewer interacts with a Twitch extension, which communicates with the game through Hypeline">
-        <div><small>01 / VIEWER</small><strong>Choose an interaction</strong><span>Join in from the channel.</span></div><b aria-hidden="true">→</b><div><small>02 / TWITCH</small><strong>Muxy Gateway</strong><span>The extension presents the options.</span></div><b aria-hidden="true">→</b><div><small>03 / GAME</small><strong>Hypeline SDK</strong><span>Your game handles the interaction.</span></div>
+        <div><small>01 / VIEWER</small><strong>Choose an interaction</strong><span>Join in from the channel.</span></div><b aria-hidden="true">→</b><div><small>02 / TWITCH</small><strong>Muxy Hypeline</strong><span>The extension presents the options.</span></div><b aria-hidden="true">→</b><div><small>03 / GAME</small><strong>Hypeline SDK</strong><span>Your game handles the interaction.</span></div>
       </div>
       <p class="caption">The game decides which actions and features are available. A connected channel alone does not verify an interaction has been delivered.</p>
     </section>
     <section id="choose-engine">
       <div class="section-label">PICK YOUR PATH</div><h2>Choose your engine</h2>
-      <p>Follow the guide for your game engine to install the SDK and build your first viewer interaction.</p>
+      <p>Start with the Unity guide to install the SDK and build your first viewer interaction. Godot is coming soon.</p>
       <div class="engine-grid">
         <article class="engine-card"><div class="engine-symbol" aria-hidden="true">◇</div><div class="card-kicker">UNITY SDK</div><h3>Build with Unity</h3><p>Set up the manager and menu, add an interaction alert, and test the healthpack example.</p><a class="button secondary" href="https://muxy.github.io/hypeline-unity/">Unity walkthrough <span aria-hidden="true">→</span></a><a class="source" href="https://github.com/muxy/hypeline-unity">View SDK source ↗</a></article>
-        <article class="engine-card"><div class="engine-symbol" aria-hidden="true">◇</div><div class="card-kicker">GODOT SDK</div><h3>Build with Godot</h3><p>Install the addon, configure your Game ID and actions, and connect a Godot project.</p><a class="button secondary" href="https://muxy.github.io/hypeline-godot/">Godot walkthrough <span aria-hidden="true">→</span></a><a class="source" href="https://github.com/muxy/hypeline-godot">View SDK source ↗</a><small class="access-note">Repository access may be required.</small></article>
+        <article class="engine-card"><div class="engine-symbol" aria-hidden="true">◇</div><div class="card-kicker">GODOT SDK</div><h3>Build with Godot</h3><p>Hypeline for Godot is coming soon.</p><span class="coming-soon">Coming soon</span></article>
       </div>
     </section>
     <section id="developers">
       <div class="section-label">FOR GAME DEVELOPERS</div><h2>Get your game ready</h2>
-      <ol class="steps"><li><strong>Create a Game ID.</strong> Sign in at <a href="https://dev.muxy.io/games">dev.muxy.io/games</a> and register your game. Use the ID in your SDK configuration.</li><li><strong>Install the SDK.</strong> Choose the Unity or Godot guide above and follow its project setup instructions.</li><li><strong>Design your interactions.</strong> Define the actions your game supports, handle them in game, and make the connection menu and viewer alerts visible.</li><li><strong>Test from end to end.</strong> Check game behavior and alert presentation locally, then connect a broadcaster channel and test a viewer action in a separate session.</li></ol>
+      <ol class="steps"><li><strong>Create a Game ID.</strong> Sign in at <a href="https://dev.muxy.io/games">dev.muxy.io/games</a> and register your game. Use the ID in your SDK configuration.</li><li><strong>Install the SDK.</strong> Follow the Unity guide above for project setup. Godot support is coming soon.</li><li><strong>Design your interactions.</strong> Define the actions your game supports, handle them in game, and make the connection menu and viewer alerts visible.</li><li><strong>Test from end to end.</strong> Check game behavior and alert presentation locally, then connect a broadcaster channel and test a viewer action in a separate session.</li></ol>
       <div class="callout"><strong>Local preview versus Twitch test</strong><p>A local test is useful for checking presentation and game logic. It does not by itself prove Twitch delivery or fulfillment. Follow your engine guide to verify the complete round trip and your target build.</p></div>
     </section>
     <section id="creators">
       <div class="section-label">FOR CREATORS</div><h2>Connect your Twitch channel</h2>
-      <p>Playing a game that supports Hypeline? You’ll connect it to your channel through the Muxy Gateway extension. The game developer chooses where its connection menu appears.</p>
-      <ol class="steps"><li><strong>Install the extension.</strong> Open <a href="https://dashboard.twitch.tv/extensions/i575hs2x9lb3u8hqujtezit03w1740">Muxy Gateway on Twitch</a>, install it, and activate it as <strong>Overlay 1</strong> on your channel.</li><li><strong>Open the configuration.</strong> Select the extension’s gear button in the Twitch Creator Dashboard. If your game appears under <strong>Linked Games</strong>, check that it is allowed.</li><li><strong>Get a code.</strong> On the configuration page, select <strong>Get New Code</strong>. The six-character code expires after five minutes; request another if needed.</li><li><strong>Connect in the game.</strong> Open its Hypeline or stream-interactivity menu, enter the code, and select <strong>Connect</strong>. Wait for the game to show that it is connected.</li><li><strong>Try an interaction.</strong> Open your channel in a separate viewer session where the extension is visible, and confirm an available action reaches the game and appears in its alert.</li></ol>
+      <p>Playing a game that supports Hypeline? You’ll connect it to your channel through the Muxy Hypeline extension. The game developer chooses where its connection menu appears.</p>
+      <div class="callout"><strong>Twitch extension awaiting approval</strong><p>The Muxy Hypeline extension is currently awaiting Twitch approval. These steps show the intended setup; an extension link will be added when it is available.</p></div>
+      <ol class="steps"><li><strong>Install the extension.</strong> Once Muxy Hypeline is available on Twitch, install it and activate it as <strong>Overlay 1</strong> on your channel.</li><li><strong>Open the configuration.</strong> Select the extension’s gear button in the Twitch Creator Dashboard. If your game appears under <strong>Linked Games</strong>, check that it is allowed.</li><li><strong>Get a code.</strong> On the configuration page, select <strong>Get New Code</strong>. The six-character code expires after five minutes; request another if needed.</li><li><strong>Connect in the game.</strong> Open its Hypeline or stream-interactivity menu, enter the code, and select <strong>Connect</strong>. Wait for the game to show that it is connected.</li><li><strong>Try an interaction.</strong> Open your channel in a separate viewer session where the extension is visible, and confirm an available action reaches the game and appears in its alert.</li></ol>
       <figure class="guide-figure">
-        <div class="screenshot-wrap"><img src="assets/twitch-extension-configuration.png" alt="Muxy Gateway Twitch extension configuration page showing a masked configuration PIN, Get New Code, and Linked Games." width="938" height="963" loading="lazy"><span class="shot-marker marker-pin" aria-hidden="true">1</span><span class="shot-marker marker-new" aria-hidden="true">2</span><span class="shot-marker marker-games" aria-hidden="true">3</span></div>
-        <figcaption><strong>Extension configuration example</strong> — the PIN is masked in this screenshot. Your linked games and settings will differ.</figcaption>
+        <div class="screenshot-wrap"><img src="assets/twitch-extension-configuration.png" alt="Example Twitch extension configuration page showing a masked configuration PIN, Get New Code, and Linked Games." width="938" height="963" loading="lazy"><span class="shot-marker marker-pin" aria-hidden="true">1</span><span class="shot-marker marker-new" aria-hidden="true">2</span><span class="shot-marker marker-games" aria-hidden="true">3</span></div>
+        <figcaption><strong>Configuration example</strong> — this screenshot shows the existing Gateway configuration, with the PIN masked. Muxy Hypeline is awaiting approval; its final appearance may differ. Your linked games and settings will differ.</figcaption>
         <ol class="shot-key"><li><span>1</span><div><strong>Configuration PIN</strong> — enter your current code in the game’s connection menu.</div></li><li><span>2</span><div><strong>Get New Code</strong> — select this when you need a fresh code.</div></li><li><span>3</span><div><strong>Linked Games</strong> — check the game’s permission if it is listed here.</div></li></ol>
       </figure>
       <div class="callout warning"><strong>Keep your code private</strong><p>Do not share the connection code or put it on stream. If it expires, request a fresh one in the extension configuration.</p></div>
-      <a class="button secondary" href="https://dashboard.twitch.tv/extensions/i575hs2x9lb3u8hqujtezit03w1740">Open the Twitch extension <span aria-hidden="true">↗</span></a>
+      <span class="coming-soon">Muxy Hypeline extension · Awaiting approval</span>
     </section>
     <section id="troubleshooting">
       <div class="section-label">NEED A HAND?</div><h2>Troubleshooting</h2>
       <details><summary>My code expired or the game will not connect</summary><p>Request a new code in the extension configuration. Check that the extension is activated, the game has a registered Game ID, and the game is allowed under Linked Games if it is listed there.</p></details>
       <details><summary>I’m connected, but viewers cannot see an action</summary><p>Check the extension placement on the correct channel, then confirm that the game has registered and enabled the action. Test from a separate viewer session.</p></details>
       <details><summary>A local test works, but the live action does not</summary><p>Local previews test game behavior or alert presentation, not Twitch delivery. Follow the complete round-trip test and troubleshooting steps in your engine guide.</p></details>
-      <p class="caption">Need implementation details? Visit the <a href="https://muxy.github.io/hypeline-unity/">Unity guide</a> or <a href="https://muxy.github.io/hypeline-godot/">Godot guide</a>.</p>
+      <p class="caption">Need implementation details? Visit the <a href="https://muxy.github.io/hypeline-unity/">Unity guide</a>. The Godot guide is coming soon.</p>
     </section>
     <footer><span>© Muxy · Hypeline Docs</span><a href="#overview">Back to top ↑</a></footer>
   </main>
